@@ -17,7 +17,7 @@ const EmailInfo = FooterLink("mailto:ohsblazerbots@gmail.com", <>ohsblazerbots@g
 const InstagramInfo = FooterLink("https://instagram.com/ohsblazerbots", <AiFillInstagram size="32" />)
 const GitHubInfo = FooterLink("https://github.com/OHSBlazerbots", <AiFillGithub size="32" />)
 const TBAInfo = <TheBlueAllianceIcon style={{width: "32px"}}/>
-const LinkedinInfo = FooterLink("https://linkedin.com/company/ohsblazerbots", <AiFillLinkedin size="32" />)
+const LinkedinInfo = FooterLink("https://linkedin.com/company/ohsblazerbots", <AiFillLinkedin size="32" role="img" aria-label="LinkedIn" />)
 
 function Footer() {
   return ( 
