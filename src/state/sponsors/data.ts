@@ -1,21 +1,20 @@
 import { makeTier, type SponsorsState, type SponsorProps } from "./types";
 
-import logo_ccsd from "../../images/logo_ccsd.png";
-import logo_comcast from "../../images/logo_comcast.png";
-import logo_haas from "../../images/logo_haas.png";
-import logo_ace from "../../images/logo_ace.png";
-import logo_fastenal from "../../images/logo_fastenal.png";
-import logo_kokoro from "../../images/logo_kokoro.jpg";
-import logo_medtronic from "../../images/logo_medtronic.png";
-import logo_ula from "../../images/logo_ula.png";
-import logo_onlinemetals from "../../images/logo_onlinemetals.png";
-import logo_merrick from "../../images/logo_merrick.png";
-import logo_bae from "../../images/logo_bae.svg";
-import logo_yea from "../../images/logo_yea.png";
-import logo_te_connectivity from "../../images/logo_te_connectivity.svg";
-import logo_campos from "../../images/logo_campos.png";
-import logo_fabworks from "../../images/logo_fabworks.svg";
-import logo_saunders from "../../images/logo_saunders.png";
+import logo_ccsd from "../../images/sponsor_logos/logo_ccsd.png";
+import logo_comcast from "../../images/sponsor_logos/logo_comcast.png";
+import logo_haas from "../../images/sponsor_logos/logo_haas.png";
+import logo_fastenal from "../../images/sponsor_logos/logo_fastenal.png";
+import logo_kokoro from "../../images/sponsor_logos/logo_kokoro.jpg";
+import logo_medtronic from "../../images/sponsor_logos/logo_medtronic.png";
+import logo_ula from "../../images/sponsor_logos/logo_ula.png";
+import logo_merrick from "../../images/sponsor_logos/logo_merrick.png";
+import logo_bae from "../../images/sponsor_logos/logo_bae.svg";
+import logo_yea from "../../images/sponsor_logos/logo_yea.png";
+import logo_te_connectivity from "../../images/sponsor_logos/logo_te_connectivity.svg";
+import logo_fabworks from "../../images/sponsor_logos/logo_fabworks.svg";
+import logo_zscaler from "../../images/sponsor_logos/logo_zscaler.svg";
+import logo_lockheed_martin from "../../images/sponsor_logos/logo_lockheed_martin.svg";
+import logo_argosy from "../../images/sponsor_logos/logo_argosy.png";
 
 //
 // Actual data for all of our sponsors
@@ -32,24 +31,23 @@ const pinkSponsors: SponsorProps[] = [
 ];
 
 const goldSponsors: SponsorProps[] = [
-  { name: "ACE Hardware", logo: logo_ace, description: "Buckley Square", webpage: "https://www.acehardware.com/store-details/17489" },
   { name: "BAE Systems", logo: logo_bae, webpage: "https://www.baesystems.com/en-us/home" },
   { name: "Medtronic", logo: logo_medtronic, webpage: "https://www.medtronic.com" },
   { name: "TE Connectivity", logo: logo_te_connectivity, webpage: "https://www.te.com/" },
-  { name: "Young Engineers Association", logo: logo_yea, webpage: "https://www.youngengineers.us/" },
+  { name: "Young Engineers Association", logo: logo_yea, webpage: "https://www.youngengineers.us" },
+  { name: "Fastenal", logo: logo_fastenal, webpage: "https://www.fastenal.com" },
+  { name: "Lockheed Martin", logo: logo_lockheed_martin, webpage: "https://lockheedmartin.com" },
+  { name: "Argosy Foundation", logo: logo_argosy, webpage: "https://www.argosy.com" }
 ];
 
 const silverSponsors: SponsorProps[] = [
-  { name: "Campos EPC", logo: logo_campos, webpage: "https://www.camposepc.com/"},
-  { name: "Fastenal", logo: logo_fastenal, webpage: "https://www.fastenal.com" },
-  { name: "Saunders", logo: logo_saunders, webpage: "https://www.saundersinc.com/" },
   { name: "United Launch Alliance", logo: logo_ula, webpage: "https://www.ulalaunch.com/"},
 ];
 
 const bronzeSponsors: SponsorProps[] = [
   { name: "Fabworks", logo: logo_fabworks, description: "Use code FRC3807 for 5% off and we'll get 5% back on our orders!", webpage: "https://www.fabworks.com/" },
   { name: "Kokoro", logo: logo_kokoro, webpage: "https://www.kokororestaurants.com/" },
-  { name: "Online Metals", logo: logo_onlinemetals, webpage: "https://www.onlinemetals.com/" },
+  { name: "Zscaler", logo: logo_zscaler, webpage: "https://www.zscaler.com/" }
 ];
   
 const sponsorsData: SponsorsState = {
