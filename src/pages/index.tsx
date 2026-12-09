@@ -5,9 +5,11 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import { Card, Carousel, Col, Row } from "react-bootstrap";
 import { BasePage, SponsorCard, SEO, DonationForm } from "../components";
 
-import pic1 from "../images/2023photos/23regionalTeam.jpg";
-import pic2 from "../images/2023photos/23regionalRobot.jpg";
-import pic3 from "../images/2023photos/23regionalCheer.jpg";
+import pic1 from "../images/2026photos/small/2026teampic.jpg";
+import pic2 from "../images/2026photos/small/2026regional0.jpg";
+import pic3 from "../images/2026photos/small/2026regional1.jpg";
+import pic4 from "../images/2026photos/small/2026regional2.jpg";
+import pic5 from "../images/2026photos/small/2026regional3.jpg";
 import { sponsorsData } from "../state/sponsors/data";
 
 const carouselStyle = {
@@ -21,8 +23,10 @@ const captionStyle = {
 
 const carouselCards = [
   { image: pic1, title: "Team Photo" },
-  { image: pic2, title: "2023 Charged-Up Robot" },
-  { image: pic3, title: "BlazerBots 3807" },
+  { image: pic2, title: "2026 Robot in Action" },
+  { image: pic3, title: "2026 Robot Lined Up" },
+  { image: pic4, title: "2026 Robot in Action" },
+  { image: pic5, title: "2026 Robot in Action" },
 ];
 
 interface CarouselCardProps {
@@ -36,12 +40,12 @@ const makeCarouselItem = (
 ) => (
   <Carousel.Item key={index}>
     <Carousel.Caption>
-      <h5 style={captionStyle}>{title}</h5>
+      <h6 style={captionStyle}>{title}</h6>
     </Carousel.Caption>
     <img
       className="d-block w-100"
       src={image}
-      alt={"Slide number" + (index + 1)}
+      alt={"Slide number " + (index + 1) + ": " + title}
     />
   </Carousel.Item>
 );
