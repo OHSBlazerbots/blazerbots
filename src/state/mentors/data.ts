@@ -9,6 +9,7 @@ import joey_muller from "../../images/mentors/joey_muller.jpg";
 import sam_goldman from "../../images/mentors/sam_goldman.jpg";
 import talya_goldman from "../../images/mentors/talya_goldman.jpg";
 import scott_miller from "../../images/mentors/scott_miller.jpg";
+import placeholder from "../../images/logo192_black.png";
 
 const mentorData: MentorProps[] = [
   {
@@ -16,7 +17,7 @@ const mentorData: MentorProps[] = [
     since: "2012",
     image: kate_mcdonnell,
     role: "Team Coach",
-    bio: "Kate McDonnell, or Ms. McD to students, began mentoring the BlazerBots during the 2012 season, the same year she began teaching computer science, math, and science at Overland High School. Today she teaches Computer Science at Overland and Elevations while studying for her PhEd in Computer Science education at the University of Florida. She's the glue that holds the team together year after year, doing all of the paperwork (there's lots of that), purchasing, and general adminstrative work. She'll frequently step in to help wherever she's needed, whether it be build, programming, or electrical!",
+    bio: "Kate McDonnell, or Dr. McD to students, began mentoring the BlazerBots during the 2012 season, the same year she began teaching computer science, math, and science at Overland High School. In 2026 she earned her PhEd in Computer Science Education from the University of Florida. Today she teaches Computer Science at Elevations High School, CCSD's online school. She's the glue that holds the team together year after year, doing all of the paperwork (there's lots of that), purchasing, and general administrative work. She'll frequently step in to help wherever she's needed, whether it be build, programming, or electrical!",
   },
   {
     name: "Troy Farris",
@@ -50,7 +51,7 @@ const mentorData: MentorProps[] = [
     name: "Joey Muller",
     since: "2022",
     image: joey_muller,
-    role: "Programming",
+    role: "Programming and Project Management",
     bio: "Joey joined the BlazerBots as a mentor for the 2023 season, after participating in high school for two years (2014-2015). Joey works as a software engineer and brings those skills to the BlazerBots, where he leads the small but dedicated programming team. He assists them with setting realistic goals and with communicating the sub-team's needs to the rest of the team.",
   },
   {
@@ -74,6 +75,27 @@ const mentorData: MentorProps[] = [
     role: "Build",
     bio: "Scott joined in 2024 and works as a Guidance, Navigation, and Controls engineer for the United Launch alliance. Scott brings his knowledge of woodworking to the team, and has generally focused on assisting with the build process. The 2024 season was Scott's first ever exposure to FRC, but he's looking forward to many more!",
   },
+  {
+    name: "Tony Bruhl",
+    since: "2026",
+    image: placeholder,
+    role: "Team Coach",
+    bio: "Tony joined the BlazerBots in the fall of 2026. He teaches computer science and math at Overland High School. In addition to coaching robotics, he also coaches Overland's wrestling team.",
+  },
+  {
+    name: "Isabella Quintana",
+    since: "2026",
+    image: placeholder,
+    role: "Team Coach",
+    bio: "Isabella joined the BlazerBots in the fall of 2026, the same year as she started working at Overland as an administrative assistant. An alum of Overland, was a student on the BlazerBots during her time as a student.",
+  },
+  {
+    name: "Paul Kim",
+    since: "2026",
+    image: placeholder,
+    role: "Mentor",
+    bio: "Paul joined the BlazerBots in the fall of 2026. He is a software engineer at Lockheed Martin.",
+  }
 ];
 
 // Mentor content is not dynamic, simply need to export values
